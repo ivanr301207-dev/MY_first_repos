@@ -1,1 +1,1 @@
-echo "OK"; exit 0
+echo "ERORR"; exit 1
